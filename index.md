@@ -13,7 +13,7 @@ This policy explains how the Android app Senti: palkkalaskuri ("Senti") handles 
 Senti stores only what you enter yourself or what it takes from a PDF or an image you choose:
 
 - your shifts, travel time, public holiday pay and paid days off, your hourly rate or monthly salary, the overtime rule you chose (the law or the commerce agreement), the contract hours of a part-time salary, the balancing period (its first day and weeks) and your monthly fringe benefits from the employer, if you set them, and the allowance rules you set up;
-- details from your tax cards (verokortti): the tax percentages, the income ceiling (tuloraja), the card's start date, the income earned under that card, and the amount you expect to earn by the end of the card's term, if you entered one; if you turned on "I have another employer", that setting and one amount you entered as paid by your other employer under the card, with its as-of date (no employer name);
+- details from your tax cards (verokortti): the tax percentages, the income ceiling (tuloraja), the card's start date, the income earned under that card, and the amount you expect to earn by the end of the card's term, if you entered one; if you turned on "I have another employer", that setting and one amount you entered as paid by your other employer under the card, with its as-of date (no employer name); and whether your tax is taken at source (lähdevero);
 - your pay periods: the start, the end and the payday of each period, and for a salary for part of a month the paid and missed working days, if you entered them;
 - the totals you enter from your payslips, including any lines after net pay you add or Senti reads from a payslip PDF (their type, quantity and amount; Senti does not ask or keep what a deduction was for), and, from a PDF, the names and amounts of the pay lines, plus the days a line of back pay or of a correction for past months covers;
 - the types you chose for payslip line names;
@@ -55,7 +55,7 @@ If you choose a PDF file or an image (a screenshot, a photo, a scanned PDF), or 
 
 You download Senti from Google Play. Google may process data about you under its own privacy policy, for example when you install or update apps. Senti itself sends nothing to Google.
 
-If you allowed your phone to share usage and diagnostics data with Google, Google Play may collect a technical report when Senti crashes or stops responding. The developer sees these reports in Google Play Console only in summary form: the Senti version, the Android version, the phone model, the country and the technical error trace, without your name or contact details. Senti adds none of the data you entered to them. You can turn this sharing off in the Google settings of your phone.
+If you allowed your phone to share usage and diagnostics data with Google, Google Play may collect a technical report when Senti crashes or stops responding. The developer sees these reports in Google Play Console grouped by the Senti version, the Android version, the phone model and the country, with the technical error trace, without your name or contact details. Senti is built so that these reports do not contain amounts or other data you entered. You can turn this sharing off in the Google settings of your phone.
 
 ## 7. Your rights
 
